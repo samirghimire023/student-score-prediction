@@ -25,6 +25,12 @@ The project predicts student final exam scores based on weekly study hours.
 - MSE
 - RMSE
 - R2 score
+## Output Graphs
 
+### Distribution of Final Scores
+![Distribution Plot](distribution_plot.png)
+
+### Regression Line
+![Regression Plot](regression_plot.png)
 ## Author
 Samir Ghimire
